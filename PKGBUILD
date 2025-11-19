@@ -5,9 +5,9 @@
 pkgname=filesystem
 pkgver=2025.10.12
 pkgrel=1
-pkgdesc='Base Arch Linux files'
+pkgdesc='Base DobraOS files'
 arch=('any')
-license=('0BSD')
+license=('0BSD' 'CC-BY-NC-SA-4.0')
 url='https://archlinux.org'
 depends=('iana-etc')
 backup=(
@@ -32,10 +32,10 @@ backup=(
 source=(
   'LICENSE'
   'arch-release'
-  'archlinux-logo.png'
-  'archlinux-logo.svg'
-  'archlinux-logo-text.svg'
-  'archlinux-logo-text-dark.svg'
+  'dobraos-logo.png'
+  'dobraos-logo.svg'
+  'dobraos-logo-text.svg'
+  'dobraos-logo-text-dark.svg'
   'crypttab'
   'env-generator'
   'fstab'
@@ -62,10 +62,10 @@ source=(
 )
 sha256sums=('7056c04df17a4e0f0bac9f787f347c9cd892cee6323d1c89528090afd0b934a3'
             '01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b'
-            '3f48779141b68a81e07fee710a42025d4f67b16240295aa4cf148a7ba99cab3c'
-            '3ffe8ea4e98db43a3ec4dcca55fd4009cd8b8d220f0996aef7a5b427fdf65234'
-            '601069e6e8920309178c397fd8cebe43410827d01899d31777d13212f0dfacf8'
-            '96e3cc81623c0537a19799f9eefa966fe46ff5f28a9dc7af1187990973baa127'
+            '37e87e96354e3c40edb117c172970fa3a9cf910bbff5a43442d4ddfcb7106944'
+            'c133bfd0ca9c4ec916da68a9411933b9f78617df907210712b3621ec43917e6e'
+            '04472cd13b17f62fe29be1a44390f5417a12e6836606c439e1654ea8aa43c2f9'
+            '4df5a277da52ad8a8f138ce4f66b2456f8e9ce4e3470510b9bab22af1f809421'
             'e03bede3d258d680548696623d5979c6edf03272e801a813c81ba5a5c64f4f82'
             'ed0cb4f1db4021f8c3b5ce78fdf91d2c0624708f58f36c9cf867f4d93c3bc6da'
             'e54626e74ed8fee4173b62a545ab1c3a3a069e4217a0ee8fc398d9933e9c1696'
@@ -77,7 +77,7 @@ sha256sums=('7056c04df17a4e0f0bac9f787f347c9cd892cee6323d1c89528090afd0b934a3'
             '785c6c3614a27ae6115a27c1ca55bbf333654780997c4ba7e181172b021d1bf3'
             '153d848ed51f2774e5a1578ea08e0c8586ecc63f7562697e035b84247edb2f82'
             'c8ee7a9faf798caab178ec51afae4146f1efd8a716b7acedf28345b6c75f9697'
-            '71ff7a6e248d9a0718344c957ec709cb6f0b18631682fa404d7cff2af3ff341d'
+            'f2155c10d88737d082d88f84b9acf8a7cd74be6b685f0001ed3cc84dccfaeca1'
             '13e2783884783ef46b8345fbcdf7880f0414c0a9c42e2b2fc6a2b048cbc2d86e'
             '1979ee468511e65109234d9ab7f26e84f0f5f2a96c3ce18740d145049cfa43f4'
             '5557d8e601b17a80d1ea7de78a9869be69637cb6a02fbfe334e22fdf64e61d4c'
@@ -216,10 +216,10 @@ package() {
     ["usr/share/factory/etc/shells"]="shells:644:0:0"
     ["usr/share/factory/etc/subgid"]="subgid:644:0:0"
     ["usr/share/factory/etc/subuid"]="subuid:644:0:0"
-    ["usr/share/pixmaps/archlinux-logo.png"]="archlinux-logo.png:644:0:0"
-    ["usr/share/pixmaps/archlinux-logo.svg"]="archlinux-logo.svg:644:0:0"
-    ["usr/share/pixmaps/archlinux-logo-text.svg"]="archlinux-logo-text.svg:644:0:0"
-    ["usr/share/pixmaps/archlinux-logo-text-dark.svg"]="archlinux-logo-text-dark.svg:644:0:0"
+    ["usr/share/pixmaps/dobraos-logo.png"]="dobraos-logo.png:644:0:0"
+    ["usr/share/pixmaps/dobraos-logo.svg"]="dobraos-logo.svg:644:0:0"
+    ["usr/share/pixmaps/dobraos-logo-text.svg"]="dobraos-logo-text.svg:644:0:0"
+    ["usr/share/pixmaps/dobraos-logo-text-dark.svg"]="dobraos-logo-text-dark.svg:644:0:0"
   )
 
   cd "$pkgdir"

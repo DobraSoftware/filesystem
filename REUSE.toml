@@ -20,8 +20,6 @@ path = [
   "*.conf",
   "*.sh",
   "arch-release",
-  "*.svg",
-  "*.png",
   "crypttab",
   "fstab",
   "env-generator",
@@ -41,3 +39,11 @@ path = [
 ]
 SPDX-FileCopyrightText = "Arch Linux contributors"
 SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = [
+  "*.svg",
+  "*.png",
+]
+SPDX-FileCopyrightText = "2025 Leandro Guedes"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
